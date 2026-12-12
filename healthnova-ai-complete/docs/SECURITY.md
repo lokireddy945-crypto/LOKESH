@@ -1,0 +1,2 @@
+# Security checklist
+Use HTTPS; secrets in deployment secret storage; Supabase Auth as identity provider; verify tokens on every API request; use JWKS verification/key rotation in production; enforce resource-level and doctor-assignment authorization; test RLS for every role; private Storage and signed URLs; validate MIME/file signatures and sizes; rate-limit endpoints; avoid logging sensitive content; implement consent, retention, export/deletion, audit and backups. Review India's DPDP Act and other applicable laws with qualified counsel before launch.

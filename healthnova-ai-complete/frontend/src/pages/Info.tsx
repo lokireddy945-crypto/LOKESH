@@ -1,0 +1,1 @@
+export default function Info({title}:{title:string}){return <main className="page"><h1>{title}</h1><p>HealthNova AI platform information. Replace this starter content with reviewed organization-specific information, privacy terms and contact details before launch.</p></main>}

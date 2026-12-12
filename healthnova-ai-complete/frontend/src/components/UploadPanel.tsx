@@ -1,0 +1,3 @@
+import {useState} from 'react';import CameraCapture from './CameraCapture';
+export default function UploadPanel(){const [file,F]=useState<File|null>(null);const [msg,M]=useState('');function choose(f?:File){if(!f)return;if(f.size>20*1024*1024){M('File exceeds 20 MB starter limit.');return}F(f);M('Selected file. Private Storage upload must be configured before real patient files are sent.')}
+return <div className="grid2"><div className="panel"><h3>Upload image / scan</h3><input type="file" accept="image/*,.dcm,.nii,.nii.gz" onChange={e=>choose(e.target.files?.[0])}/>{file&&<p>{file.name}</p>}{msg&&<small>{msg}</small>}</div><CameraCapture onFile={choose}/></div>}

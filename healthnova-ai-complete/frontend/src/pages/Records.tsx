@@ -1,0 +1,2 @@
+import {useEffect,useState} from 'react';import {api,token} from '../lib/api';
+export default function Records(){const [items,I]=useState<any[]>([]),[msg,M]=useState('Loading…');useEffect(()=>{(async()=>{try{I(await api<any[]>('/api/v1/assessments',await token()));M('')}catch(e){M(e instanceof Error?e.message:'Unable to load')}})()},[]);return <main className="page"><h1>Medical history</h1>{items.map(x=><article className="panel" key={x.id}>{x.assessment_type} · {x.status} · {x.created_at}</article>)}<p>{msg||(!items.length?'No records yet.':'')}</p></main>}

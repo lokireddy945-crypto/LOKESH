@@ -1,0 +1,2 @@
+# Setup
+Install Node 20+, Python 3.12+, Git and optionally Docker Desktop. Create a Supabase project, run `database/schema.sql`, enable email/password auth, configure verification/recovery redirect URLs, create private buckets (`patient-uploads`, `skin-images`, `hair-images`, `medical-documents`, `mri-images`, `doctor-credentials`, `generated-reports`), configure restrictive storage policies and set `.env` values. Start with `docker compose up --build`. Never expose the service-role key in frontend code. Never commit `.env`.

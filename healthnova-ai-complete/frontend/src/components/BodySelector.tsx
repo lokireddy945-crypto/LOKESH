@@ -1,0 +1,2 @@
+const parts=['Head','Neck','Chest','Abdomen','Back','Left arm','Right arm','Left leg','Right leg','Other'];
+export default function BodySelector({value,onChange}:{value:string,onChange:(v:string)=>void}){return <div className="panel"><h3>Choose body region</h3><div className="regions">{parts.map(x=><button className={value===x?'chosen':''} onClick={()=>onChange(x)} key={x}>{x}</button>)}</div><small>Illustrative region selector; not a diagnostic anatomical map.</small></div>}

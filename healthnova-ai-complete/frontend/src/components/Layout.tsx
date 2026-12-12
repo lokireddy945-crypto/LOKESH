@@ -1,0 +1,2 @@
+import {Link,Outlet} from 'react-router-dom';
+export default function Layout(){return <><header><Link className="brand" to="/">✚ HealthNova <b>AI</b></Link><nav><Link to="/services">Services</Link><Link to="/about">About</Link><Link to="/login">Sign in</Link><Link to="/register">Register</Link></nav></header><Outlet/><footer>HealthNova AI · Educational and research platform · Not a diagnostic service</footer></>}

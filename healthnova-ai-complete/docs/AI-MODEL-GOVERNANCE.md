@@ -1,0 +1,2 @@
+# AI governance
+No model weights are included. Document model owner/license, intended and excluded use, data provenance, preprocessing, model version, validation protocol, subgroup performance, calibration evidence, known limitations, monitoring and rollback. Do not invent findings or confidence percentages. A model must be evaluated and professionally reviewed for its intended use. No regulatory approval is implied.

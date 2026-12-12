@@ -1,0 +1,2 @@
+import {useEffect,useState} from 'react';import {Navigate} from 'react-router-dom';import {supabase} from '../lib/supabase';
+export default function Protected({children}:{children:React.ReactNode}){const [ok,S]=useState<boolean|null>(null);useEffect(()=>{if(!supabase){S(false);return}supabase.auth.getSession().then(({data})=>S(!!data.session))},[]);return ok===null?<p>Checking session…</p>:ok?<>{children}</>:<Navigate to="/login"/>}

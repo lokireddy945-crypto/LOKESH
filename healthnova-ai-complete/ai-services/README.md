@@ -1,0 +1,1 @@
+DEEPDERM, hair/scalp, body assessment, ALZMIND (MRI/DICOM/NIfTI) and SENTIS adapters are included. No model weights or clinical dataset are included. Adapters honestly return not_configured. Only integrate properly licensed, evaluated, versioned and clinically reviewed models.
